@@ -1,4 +1,0 @@
-v = "jagatheesan"
-print(v)
-
-
